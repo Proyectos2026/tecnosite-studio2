@@ -1,0 +1,323 @@
+:root {
+  --primary: #2563eb;
+  --secondary: #f97316;
+  --dark: #0f172a;
+  --gray: #64748b;
+  --light: #f8fafc;
+  --white: #ffffff;
+}
+
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--white);
+  color: #1f2937;
+  line-height: 1.8;
+}
+
+/* ================= UTILIDADES ================= */
+.container {
+  width: 92%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-desc {
+  margin: 25px auto 70px;
+  color: var(--gray);
+  max-width: 680px;
+  font-size: 1.05rem;
+}
+
+/* ================= BOTONES ================= */
+.btn,
+.btn-primary,
+.btn-secondary {
+  padding: 16px 36px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all .3s ease;
+}
+
+.btn,
+.btn-primary {
+  background: var(--secondary);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover,
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0,0,0,.2);
+}
+
+.btn-secondary {
+  border: 2px solid white;
+  color: white;
+}
+
+/* ================= HEADER ================= */
+/* LOGO */
+.logo-img {
+  width: 9rem;      /* ancho */
+  height: 3rem;     /* alto */
+  object-fit: contain;
+}
+
+.header {
+  background: linear-gradient(90deg, #1e3a8a, #2563eb);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 0;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: white;
+}
+
+.logo span {
+  color: var(--secondary);
+}
+
+.nav a {
+  color: white;
+  margin-left: 28px;
+  font-weight: 500;
+}
+
+/* ================= HERO ================= */
+.hero {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  padding: 200px 0 240px;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 160px;
+  background: white;
+  border-radius: 100% 100% 0 0;
+}
+
+.hero h2 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.2rem;
+  opacity: .95;
+}
+
+.hero-buttons {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+}
+
+/* ================= SERVICIOS ================= */
+.services {
+  padding: 160px 0;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 2.6rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 45px;
+  margin-top: 80px;
+}
+
+.card {
+  background: white;
+  padding: 55px 45px;
+  border-radius: 28px;
+  box-shadow: 0 25px 60px rgba(0,0,0,.08);
+  transition: all .3s ease;
+}
+
+.card h3 {
+  margin-bottom: 18px;
+  color: var(--primary);
+  font-size: 1.35rem;
+}
+
+.card p {
+  font-size: 1.05rem;
+  color: #334155;
+}
+
+.card:hover {
+  transform: translateY(-14px);
+  box-shadow: 0 40px 90px rgba(0,0,0,.18);
+}
+
+/* ================= BENEFICIOS ================= */
+.benefits {
+  background: linear-gradient(135deg, #eff6ff, #f8fafc);
+  padding: 160px 0;
+  text-align: center;
+}
+
+.benefits h2 {
+  font-size: 2.5rem;
+}
+
+.benefit-grid {
+  margin-top: 80px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+}
+
+.benefit-grid div {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 22px;
+  box-shadow: 0 20px 45px rgba(0,0,0,.08);
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+/* ================= CONTACTO ================= */
+.contact {
+  padding: 180px 0;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 2.6rem;
+}
+
+.contact form {
+  max-width: 600px;
+  margin: 70px auto 0;
+  background: white;
+  padding: 50px;
+  border-radius: 28px;
+  box-shadow: 0 40px 90px rgba(0,0,0,.15);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 18px 20px;
+  border-radius: 14px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+}
+
+.contact textarea {
+  min-height: 160px;
+}
+
+#formStatus {
+  margin-top: 25px;
+  font-weight: 600;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: linear-gradient(90deg, #1e3a8a, #2563eb);
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* ================= WHATSAPP FLOAT ================= */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 68px;
+  height: 68px;
+  background: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 25px 45px rgba(0,0,0,.35);
+  z-index: 999;
+  transition: transform .3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.15);
+}
+
+.whatsapp-float img {
+  width: 38px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+  .hero {
+    padding: 150px 0 190px;
+  }
+
+  .hero h2 {
+    font-size: 2.2rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .services,
+  .benefits,
+  .contact {
+    padding: 120px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo-img {
+    width: 7.5rem;
+    height: 2.5rem;
+  }
+}

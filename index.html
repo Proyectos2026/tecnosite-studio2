@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>TecnoSite Studio | Landing Pages para PYMES</title>
+  <meta name="description" content="Landing pages modernas y profesionales para PYMES que quieren vender más." />
+
+  <!-- GOOGLE FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container nav">
+       <!-- LOGO -->
+      <div class="logo">
+        <img src="assets/logo.jpeg" alt="TecnoSite Studio" class="logo-img">
+      </div>
+      <div class="logo"> TecnoSite<span>Studio</span> </div>
+
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#contacto" class="btn">Cotizar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container">
+      <h2>Landing Pages que convierten visitas en clientes</h2>
+      <p>Diseño profesional, rápido y enfocado en ventas para PYMES y emprendedores.</p>
+
+      <div class="hero-buttons">
+        <a href="#contacto" class="btn-primary">Cotizar Ahora</a>
+        <a href="#servicios" class="btn-secondary">Ver Servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICIOS ================= -->
+  <section id="servicios" class="services">
+    <div class="container">
+      <h2>Nuestros Servicios</h2>
+      <p class="section-desc">
+        Soluciones digitales diseñadas para atraer clientes y aumentar tus ventas.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Landing Pages</h3>
+          <p>Diseñadas estratégicamente para captar clientes desde el primer vistazo.</p>
+        </div>
+
+        <div class="card">
+          <h3>Diseño Responsive</h3>
+          <p>Tu web perfecta en celular, tablet y computadora.</p>
+        </div>
+
+        <div class="card">
+          <h3>Integraciones</h3>
+          <p>Formularios, EmailJS, WhatsApp y automatizaciones.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BENEFICIOS ================= -->
+  <section id="beneficios" class="benefits">
+    <div class="container">
+      <h2>¿Por qué elegir TecnoSite Studio?</h2>
+
+      <div class="benefit-grid">
+        <div>⚡ Carga ultra rápida</div>
+        <div>📱 Mobile First</div>
+        <div>🎯 Enfocado en conversión</div>
+        <div>🚀 Ideal para campañas publicitarias</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACTO ================= -->
+  <section id="contacto" class="contact">
+    <div class="container">
+      <h2>Solicita tu Landing Page</h2>
+      <p class="section-desc">
+        Cuéntanos sobre tu negocio y te contactamos.
+      </p>
+
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Nombre completo" required />
+        <input type="email" name="email" placeholder="Correo electrónico" required />
+        <textarea name="message" placeholder="Cuéntanos sobre tu proyecto" required></textarea>
+        <button type="submit" class="btn-primary">Enviar Mensaje</button>
+      </form>
+
+      <p id="formStatus"></p>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <p>© 2026 TecnoSite Studio · Diseño Web Profesional</p>
+  </footer>
+
+  <!-- ================= WHATSAPP FLOAT ================= -->
+  <a
+    href="https://wa.me/50663525920?text=Hola%20quiero%20información%20sobre%20una%20landing%20page"
+    class="whatsapp-float"
+    target="_blank"
+    aria-label="WhatsApp"
+  >
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+  </a>
+
+  <!-- ================= EMAILJS ================= -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    (function () {
+      emailjs.init("2orRLOZ4HjPlLZ9Fd");
+    })();
+  </script>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
